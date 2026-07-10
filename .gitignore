@@ -1,0 +1,59 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== 环境变量 / 密钥 =====
+.env
+*.env
+!.env.example
+
+# ===== 模型权重 & 训练产物（体积大，不入库）=====
+model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.msgpack
+optimizer.pt
+scheduler.pt
+scaler.pt
+rng_state.pth
+checkpoint-*/
+qwen_risk_model/
+qwen_sentiment_model/
+runs/
+wandb/
+
+# ===== 日志 & 运行时产物 =====
+logs/
+*.log
+# 运行时生成的分析报告不入库（仅保留一份示例报告作演示）
+Financial-MCP-Agent/reports/*.md
+!Financial-MCP-Agent/reports/report_茅台_600519_20260717.md
+
+# ===== IDE / 系统 =====
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# ===== 数据缓存 =====
+*.tmp
+.cache/
+
+# ===== 部署辅助脚本（不入库）=====
+build_history.sh
